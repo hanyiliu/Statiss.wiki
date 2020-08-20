@@ -23,4 +23,5 @@ Clearly, there are still a few more features that are needed to be added. These 
 
 If any issues are found, feel free to report them here:
 https://github.com/Hammoi/Statiss/issues
+(Ideas would be appreciated also)
 
