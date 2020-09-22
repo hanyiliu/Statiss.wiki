@@ -12,6 +12,8 @@ Currently, this mod is able to show information including:
 * Slayers (Level, Xp, Bosses done)
 * Unique Talismans
 * Misc (Fairy souls, Purse, Highest crit)
+* Catacombs Level
+* Class Levels
 
 Clearly, there are still a few more features that are needed to be added. These are, but not limited to:
 * Minions (Crafted, slots)
@@ -20,6 +22,7 @@ Clearly, there are still a few more features that are needed to be added. These 
 * Collections
 * Auction information (Coins earned and spent, items sold)
 * Inventory viewer (a GUI?)
+* Dungeon floor runs
 
 If any issues are found, feel free to report them here:
 https://github.com/Hammoi/Statiss/issues
